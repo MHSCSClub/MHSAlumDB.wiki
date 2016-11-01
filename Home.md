@@ -2,8 +2,8 @@ Welcome to the MHSAlumDB wiki!
 
 
 #Roles
-##Max Bobby (project lead, integration manager)
-###A $$$ (lead for back-end side. PHP and MySQL, etc.)
+##Max Bobby (project lead)
+###A $$$ (integration manager, lead for back-end side. PHP and MySQL, etc.)
 ####Pablo Garza (back end)
 ####Nicholas Andrzejkiewicz (back end)
 ####Ravid Rahman (back end)
