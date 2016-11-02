@@ -10,5 +10,9 @@ Welcome to the MHSAlumDB wiki!
 ###Jordan Ramirez (lead for front-end side. HTML, CSS, etc.)
 ####Sam Brause (front end)
 ####Paul Pedrozo (front end)
+##Yi Zhao (Consultant)
+##Jack Phillips (Consultant)
+#Jigar Jadav (Supervisor)
 
-People who inappropriately edit this wiki will have commit privileges removed.
+
+People who inappropriately edit this wiki will have commit privileges removed.  
