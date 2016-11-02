@@ -2,8 +2,8 @@ Welcome to the MHSAlumDB wiki!
 
 
 #Roles
-##Andrew Katz (project lead, integration manager)
-###Max Bobby (lead for back-end side. PHP and MySQL, etc.)
+Andrew Katz (project lead, integration manager)
+**Max Bobby (lead for back-end side. PHP and MySQL, etc.)
 ####Pablo Garza (back end)
 ####Nicholas Andrzejkiewicz (back end)
 ####Ravid Rahman (back end)
