@@ -2,17 +2,19 @@ Welcome to the MHSAlumDB wiki!
 
 
 #Roles
-* Andrew Katz (project lead, integration manager)
-* Max Bobby (lead for back-end side. PHP and MySQL, etc.)
-* Pablo Garza (back end)
-* Nicholas Andrzejkiewicz (back end)
-* Ravid Rahman (back end)
+* Jigar Jadav (Supervisor)
+* Max Bobby (project lead, back end)
+* Andrew Katz (integration manager, lead for back-end side. PHP and MySQL, etc.)
+* Pablo Garza (Back-end developer)
+* Nicholas Andrzejkiewicz (Back-end developer)
 * Jordan Ramirez (lead for front-end side. HTML, CSS, etc.)
-* Sam Brause (front end)
-* Paul Pedrozo (front end)
+* Sam Brause (Front-end developer)
+* Ravid Rahman (Front-end developer)
+* Paul Pedrozo (Front-end developer)
+* Alex Rothman (Database Engineer)
 * Yi Zhao (Consultant)
 * Jack Phillips (Consultant)
-* Jigar Jadav (Supervisor)
+
 
 
 People who inappropriately edit this wiki will have commit privileges removed.  
