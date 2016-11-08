@@ -1,5 +1,9 @@
 Welcome to the MHSAlumDB wiki!
 
+#Programs required:
+* You will need to install Github Desktop (or git, if you are on linux) - https://desktop.github.com/
+* You will also need Visual Studio Code (or emacs/vi/nano if you are on linux without xorg) - https://code.visualstudio.com/
+
 
 #Roles
 * Jigar Jadav (Supervisor)
