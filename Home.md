@@ -18,7 +18,3 @@ Welcome to the MHSAlumDB wiki!
 * Alex Rothman (Database Engineer)
 * Yi Zhao (Consultant)
 * Jack Phillips (Consultant)
-
-
-
-People who inappropriately edit this wiki will have commit privileges removed.  
