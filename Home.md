@@ -1,4 +1,4 @@
-Welcome to the MHSAlumDB wiki!
+### Welcome to the MHSAlumDB wiki!
 
 #Programs required:
 * You will need to install Github Desktop (or git, if you are on linux) - https://desktop.github.com/
